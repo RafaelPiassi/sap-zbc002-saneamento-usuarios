@@ -2,7 +2,7 @@
 
 **Desenvolvedor:** RPIASSI - Rafael Piassi
 
-Fonte: [ZBCR002.ABAP](ZBCR002.ABAP) — complementa a [ZBC001](https://github.com/RafaelPiassi/sap-zbc001-relacao-usuarios)
+Fonte: [ZBCR002.ABAP](ZBCR002.ABAP) — complementa a [ZBC001](../ZBC001/README.md)
 (que é só listagem). Aqui há **alteração de dados**, sempre via `BAPI_USER_CHANGE`.
 
 ---
